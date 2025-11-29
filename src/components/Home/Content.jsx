@@ -15,7 +15,7 @@ const Content = () => {
 
         {/* IMAGE */}
         <div
-          className="w-full  h-[350px] sm:h-[380px] md:h-[420px] lg:h-[450px] rounded-xl shadow-lg  bg-center bg-cover "
+          className="w-full  h-[350px] sm:h-[380px] md:h-[420px] lg:h-[450px] rounded-xl shadow-lg  bg-center bg-cover transition-all duration-500 ease-out"
           style={{ backgroundImage: `url(${contimg})` }}
         ></div>
 
@@ -65,7 +65,7 @@ const Content = () => {
           ].map((item) => (
             <div
               key={item}
-              className="p-4 rounded-lg bg-white/10 backdrop-blur-md border border-white/20"
+              className="p-4 rounded-lg bg-white/10 backdrop-blur-md border cursor-pointer border-purple-500"
             >
               {item}
             </div>

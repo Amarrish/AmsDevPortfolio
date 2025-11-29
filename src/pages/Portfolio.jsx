@@ -23,7 +23,7 @@ const Portfolio = () => {
       </div>
 
       {/* MAIN CONTENT inside animation */}
-      <div className="relative z-10">
+      <div className="relative z-10 scroll-smooth transform-gpu">
         <Header />
         <Home />
       </div>
